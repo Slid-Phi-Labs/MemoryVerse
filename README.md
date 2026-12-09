@@ -10,6 +10,13 @@ crash-safe, and attributable.
 | json-chamber-sdk | `json-chamber-sdk/` | Chamber: JSON sealing with φ-split keyword shares. |
 | remember | `remember/` | Voice-first memory journal: speak a memory, it's captured and timestamped; ask what you said, it answers. |
 
+## Tests
+
+Per part (no root gate yet): `remember/` —
+`python -m pytest remember/tests/test_remember.py`;
+`json-chamber-sdk/` — `python -m pytest json-chamber-sdk/json_chamber/test_aont.py`;
+`pmcp/` — build and run `pmcp/tests/test_pmcp.c` per `pmcp/README`.
+
 ## Provenance
 
 Fused from three repos with full history preserved (merge commits, not
